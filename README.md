@@ -53,10 +53,12 @@ Computer Graphics from Scratch in C++ — 100 Hands-on Exercises
 - [x] **HW34 — Image Filtering**：实现二维卷积和低通滤波，对比直接降采样与滤波后降采样。
 - [x] **HW35 — SSAA**：以更高分辨率渲染图像，再进行过滤和降采样。
 - [x] **HW36 — MSAA Improvement**：将多重采样应用于三维光栅化场景，处理深度、覆盖与颜色。
+- [ ] 
 - [x] **HW37 — Rasterization Rules**：实现 Top-Left Rule，处理退化三角形、共享边和像素中心采样规则。
 - [x] **HW38 — Surface Normal**：根据三角形顶点计算面法线，并根据邻接面计算顶点法线。
 - [x] **HW39 — Lambert Lighting**：实现 Ambient 与 Diffuse，利用法线和光照方向计算亮度。
 - [x] **HW40 — Blinn-Phong Lighting**：实现 Ambient、Diffuse、Specular，支持控制材质参数和光源位置。
+- [ ] 
 - [x] **HW41 — Flat Shading**：每个三角形只计算一次光照，观察模型的平面着色效果。
 - [x] **HW42 — Gouraud Shading**：在顶点计算光照颜色，再插值到三角形内部。
 - [x] **HW43 — Phong Shading**：对顶点法线插值，在每个像素计算光照，并与 Gouraud 对比。
