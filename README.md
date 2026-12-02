@@ -2,6 +2,8 @@
 
 日常 C++ 刷题在 [leetcode](leetcode/README.md)。用 Visual Studio 打开仓库根目录，可以单独运行和调试每道题。
 
+手写 C++ 容器和学习顺序见 [数据结构](data_structures/README.md)。
+
 HW32～HW50 已全部补齐数学检查、中文注释与独立对照图。运行及逐章学习方法见 [HW32～HW50 学习指南](docs/HW32至HW50_学习指南.md)。窗口运行任意一章后，可按左右方向键切换这 19 章。
 
 本次 Debug/Release 五组验收均通过，全部数学检查 142 PASS、0 FAIL；结果与修改范围见 [HW32～HW50 验收记录](docs/HW32至HW50_验收记录.md)。

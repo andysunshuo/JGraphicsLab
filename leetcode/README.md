@@ -1,11 +1,14 @@
 # LeetCode C++ 练习
 
-每道题一个 `.cpp`，文件名用「四位题号_英文题名」，例如 `0001_two_sum.cpp`。文件开头记录题目链接、简短题意和约束。`Solution` 保留 LeetCode 的函数签名，`main()` 放可直接运行的示例和边界用例。练习时填写 `Solution`，提交到 LeetCode 时复制 `Solution` 和所需的头文件。
+用 Visual Studio 打开 JGraphicsLab 根目录，在文件夹视图展开 `leetcode/hot100`。[Hot 100 倒序索引](hot100/README.md) 收录 100 道题的 C++ 参考解，直接使用仓库里的手写数据结构。已有练习稿和参考解沿用同一顺序编号，参考解在下一级 `solutions` 文件夹。
 
-## 在 Visual Studio 里运行
+## Hot 100 倒序
 
-1. 通过 **文件 → 打开 → 文件夹** 打开 `JGraphicsLab` 根目录，等待 CMake 配置完成。
-2. 第一次可选 `leetcode_template.exe` 作为启动项。以后用题目对应的目标，例如 `leetcode_0001_two_sum.exe`。
-3. 打开题目的 `.cpp`，在 `Solution` 中写代码。按 `Ctrl+F5` 查看控制台的 PASS 或 FAIL，按 `F5` 进入调试，可在函数里打断点。
+按[力扣官方题单](https://leetcode.cn/studyplan/top-100-liked/)从末尾往前练。文件名前两位是练习顺序，后四位是题号。
 
-新题按约定命名后会成为独立目标。若启动项列表尚未出现新题，重新配置 CMake 缓存。
+1. [287. 寻找重复数](hot100/01_0287_find_the_duplicate_number.cpp)
+2. [31. 下一个排列](hot100/02_0031_next_permutation.cpp)
+3. [75. 颜色分类](hot100/03_0075_sort_colors.cpp)
+4. [169. 多数元素](hot100/04_0169_majority_element.cpp)
+5. [136. 只出现一次的数字](hot100/05_0136_single_number.cpp)
+6. [72. 编辑距离](hot100/06_0072_edit_distance.cpp)

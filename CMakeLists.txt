@@ -111,6 +111,13 @@ target_link_libraries(JGraphicsLab PRIVATE JRenderLab user32 gdi32 shell32)
 add_executable(JRenderLabCLI src/Application/ConsoleMain.cpp)
 target_link_libraries(JRenderLabCLI PRIVATE JRenderLab)
 add_subdirectory(leetcode)
+
+add_executable(data_structures_demo EXCLUDE_FROM_ALL data_structures/DataStructuresDemo.cpp)
+set_target_properties(data_structures_demo PROPERTIES EXCLUDE_FROM_DEFAULT_BUILD TRUE)
+if(MSVC)
+    target_compile_options(data_structures_demo PRIVATE /utf-8)
+endif()
+
 include(CTest)
 if(BUILD_TESTING)
     add_executable(JRenderLabTests tests/IntegrationTests.cpp)

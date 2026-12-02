@@ -1,0 +1,25 @@
+#pragma once
+
+// 这是数据结构聚合头文件，适合快速试验。
+// 正式学习时建议直接打开具体头文件，观察各容器不同的所有权与复杂度。
+#include "Array.h"
+#include "AvlTree.h"
+#include "BinaryHeap.h"
+#include "BinaryTree.h"
+#include "BinarySearchTree.h"
+#include "Deque.h"
+#include "DisjointSet.h"
+#include "DoublyLinkedList.h"
+#include "FenwickTree.h"
+#include "Graph.h"
+#include "HashMap.h"
+#include "HashSet.h"
+#include "PriorityQueue.h"
+#include "Queue.h"
+#include "RedBlackTree.h"
+#include "SegmentTree.h"
+#include "SinglyLinkedList.h"
+#include "Stack.h"
+#include "String.h"
+#include "Trie.h"
+#include "Vector.h"

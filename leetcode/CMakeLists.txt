@@ -3,7 +3,7 @@ if(MSVC)
 endif()
 
 set(leetcode_targets leetcode_template)
-add_executable(leetcode_template template.cpp)
+add_executable(leetcode_template template.cpp "hot100/selfhash.cpp")
 
 file(GLOB problem_sources CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/[0-9]*.cpp")
 foreach(source IN LISTS problem_sources)
